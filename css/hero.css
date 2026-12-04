@@ -1,7 +1,17 @@
-.hero-img {
+.hero .hero-img,
+.bottom-hero .hero-img {
   height: 400px;
   width: 100%;
+}
+
+.hero .hero-img {
   background: url("../img/hero-mobile.jpg") no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.bottom-hero .hero-img {
+  background: url("../img/bottom-hero-mobile.jpg") no-repeat;
   background-size: cover;
   background-position: center;
 }
@@ -16,10 +26,15 @@
 }
 
 @media screen and (min-width: 768px) {
-  .hero-img {
+  .hero .hero-img {
     background: url("../img/hero-tablet.jpg") no-repeat;
     background-size: cover;
     height: 620px;
+  }
+  .bottom-hero .hero-img {
+    background: url("../img/bottom-hero-tablet.jpg") no-repeat;
+    background-size: cover;
+    height: 400px;
   }
   .hero h2 {
     padding: 88px 60px;
@@ -30,8 +45,14 @@
 }
 
 @media screen and (min-width: 1024px) {
-  .hero-img {
+  .hero .hero-img {
     background: url("../img/hero-desktop.jpg") no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 620px;
+  }
+  .bottom-hero .hero-img {
+    background: url("../img/bottom-hero-desktop.jpg") no-repeat;
     background-size: cover;
     background-position: center;
     height: 620px;
@@ -42,14 +63,14 @@
   }
 }
 
-  @media screen and (min-width: 1920px) {
-    .hero h2 {
-      padding: 88px 160px;
-    }
+@media screen and (min-width: 1536px) {
+  .hero h2 {
+    padding: 88px 128px;
   }
+}
 
-  @media screen and (min-width: 1536px) {
-    .hero h2 {
-      padding: 88px 128px;
-    }
+@media screen and (min-width: 1920px) {
+  .hero h2 {
+    padding: 88px 160px;
   }
+}

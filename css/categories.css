@@ -1,12 +1,3 @@
-.categories {
-  margin-bottom: 80px;
-}
-
-.categories .section-title {
-  width: 312px;
-  margin: 0 auto;
-}
-
 .categories-cards {
   display: flex;
   flex-direction: column;
@@ -27,10 +18,10 @@
   border-radius: 16px;
 }
 
-.categories-cards .card h3 {
+/*.categories-cards .card h3 {
   font-size: 28px;
   font-weight: var(--title-wight);
-}
+}*/
 
 .categories-cards .card.single-line {
   padding-top: 50px;
@@ -52,18 +43,18 @@
 }
 
 @media screen and (min-width: 1024px) {
-  .categories-cards {
+  /*.categories-cards {
     max-width: 960px;
     margin-inline: auto;
+  }*/
+
+  .categories-cards .card {
+    width: 430px; /* 4 * 216px + 3 * 24px (gap) = 936px */
   }
 
-  .categories-cards a.card {
-    width: 216px; /* 4 * 216px + 3 * 24px (gap) = 936px */
-  }
-
-  .categories-cards .card h3 {
+  /*.categories-cards .card h3 {
     font-size: 20px;
-  }
+  }*/
 }
 
 @media screen and (min-width: 1440px) {

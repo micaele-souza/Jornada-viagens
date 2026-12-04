@@ -21,10 +21,6 @@
 
 .offers-cards .card header {
   margin-bottom: 24px;
-  display: block;
-  position: static;
-  padding: 0;
-  background-color: transparent;
 }
 
 .offers-cards .card header p {
@@ -34,7 +30,7 @@
 
 .offers-cards .card header h3 {
   font-size: 40px;
-  font-weight: var(--title-weight: 700);
+  font-weight: var(--title-weight);
   margin: 8px 0 0;
   text-align: center;
   white-space: nowrap;
@@ -94,7 +90,7 @@
   }
 }
 @media screen and (min-width: 1920px) {
-  .offers-cards .card {
+  .offers-cards {
     width: 1250px;
     margin: 0 auto;
   }
