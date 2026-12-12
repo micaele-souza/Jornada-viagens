@@ -47,10 +47,13 @@
     max-width: 960px;
     margin-inline: auto;
   }*/
+ .categories-cards {
+    flex-wrap: nowrap;
+    gap: 16px;
+  }
 
-
-  .categories-cards .card {
-    width: 430px; /* 4 * 216px + 3 * 24px (gap) = 936px */
+  .categories-cards a.card {
+    width: 216px; /* 4 * 216px + 3 * 24px (gap) = 936px */
   }
 
   /*.categories-cards .card h3 {
@@ -59,7 +62,7 @@
 }
 
 @media screen and (min-width: 1440px) {
-  .categories-cards .card {
+  .categories-cards a.card {
     width: 280px;
   }
 }
