@@ -18,17 +18,10 @@
   border-radius: 16px;
 }
 
-<<<<<<< Updated upstream
 /*.categories-cards .card h3 {
   font-size: 28px;
   font-weight: var(--title-wight);
 }*/
-=======
-.categories-cards .card h3 {
-  font-size: 28px;
-  font-weight: var(--title-wight);
-}
->>>>>>> Stashed changes
 
 .categories-cards .card.single-line {
   padding-top: 50px;
@@ -50,27 +43,19 @@
 }
 
 @media screen and (min-width: 1024px) {
-<<<<<<< Updated upstream
   /*.categories-cards {
     max-width: 960px;
     margin-inline: auto;
   }*/
   .categories-cards {
     flex-wrap: nowrap;
-    gap: 16px;
-=======
-  .categories-cards {
     max-width: 960px;
+    gap: 16px;
     margin-inline: auto;
   }
 
   .categories-cards a.card {
     width: 216px; /* 4 * 216px + 3 * 24px (gap) = 936px */
-  }
-
-  .categories-cards .card h3 {
-    font-size: 20px;
->>>>>>> Stashed changes
   }
 
   .categories-cards a.card {
@@ -83,8 +68,12 @@
 }
 
 @media screen and (min-width: 1440px) {
+  .categories-cards {
+    max-width: 1200px;
+  }
+  
   .categories-cards a.card {
-    width: 280px;
+    width: 288px;
   }
 }
 

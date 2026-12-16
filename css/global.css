@@ -66,6 +66,16 @@ section.bottom-hero {
   align-items: center;
 }
 
+.content-title {
+  font-size: 28px;
+  font-weight: var(--text-wight: 700px);
+}
+.content-text {
+  font-size: 20px;
+  font-weight: var(--text-wight: 400px);
+  line-height: 32px;
+}
+
 .button {
   min-width: 280px;
   height: 64px;
@@ -109,5 +119,3 @@ section.bottom-hero {
     width: 1200px;
   }
 }
-
-

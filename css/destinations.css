@@ -31,13 +31,12 @@
 
 .destinations .item p {
   margin-bottom: 24px;
-  font-size: 20px;
-  }
+}
 
-  .destinations .item header p {
-    font-size: 20px;
-    font-weight: var(--text-weight);
-  }
+.destinations .item header p {
+  font-size: 20px;
+  font-weight: var(--text-weight);
+}
 
 .destinations .button {
   width: 100%;
@@ -79,9 +78,8 @@
     flex-direction: row;
     display: flex;
     gap: 24px;
-   
   }
   .destinations .item {
-   flex: 1;
+    flex: 1;
   }
 }
