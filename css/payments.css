@@ -1,0 +1,26 @@
+.payments .image-galery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  height: 460px;
+  margin-top: 24px;
+}
+
+.payments .text-content .content-title {
+ margin-bottom: 24px;
+}
+.payments .image-galery .image.first {
+  background: url(../img/Montagem-japão-1\ mobile.jpg) no-repeat;
+  background-size: cover;
+}
+.payments .image-galery .image.second {
+  background: url(../img/Montagem-japão-2\ mobile.jpg) no-repeat;
+  background-size: cover;
+}
+.payments .image-galery .image.third.colspan-2 {
+  background: url(../img/Montagem-japão-3\ mobile.png) no-repeat;
+  background-size: cover;
+}
+.payments .image-galery .image.colspan-2 {
+  grid-column: span 2;
+}
