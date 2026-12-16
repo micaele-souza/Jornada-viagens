@@ -47,7 +47,7 @@
     max-width: 960px;
     margin-inline: auto;
   }*/
- .categories-cards {
+  .categories-cards {
     flex-wrap: nowrap;
     gap: 16px;
   }
